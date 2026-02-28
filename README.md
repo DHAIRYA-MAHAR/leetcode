@@ -1,4 +1,4 @@
-# leetcode# LeetCode Solver Pro+ 🚀
+#LeetCode Solver Pro+ 🚀
 
 An enterprise-grade LeetCode solution generator using FastAPI, Chrome Extension (MV3), and OpenRouter API.
 
